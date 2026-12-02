@@ -7,7 +7,7 @@
 <sub>Web &amp; mobile experiences, built with care.</sub>
 
 <p>
-  <a href="https://lawrencegalve.vercel.app"><img src="./assets/intro-portfolio.svg" alt="Portfolio" width="128" height="34"></a>&nbsp;
+  <a href="https://portfolio.leolawrencegalve.workers.dev"><img src="./assets/intro-portfolio.svg" alt="Main portfolio" width="148" height="34"></a>&nbsp;
   <a href="https://leolawrencegalve.vercel.app"><img src="./assets/intro-desktop.svg" alt="Desktop experience" width="180" height="34"></a>&nbsp;
   <a href="mailto:lawrencegalve.dev@gmail.com"><img src="./assets/intro-contact.svg" alt="Say hello" width="118" height="34"></a>
 </p>
@@ -89,15 +89,15 @@ software that solves real needs and works reliably every day.
 <h2><a name="beyond-the-code"></a><img src="./assets/section-portfolios.svg" alt="Find your way in — Portfolios and links" width="100%"></h2>
 
 <p>
-  <a href="https://lawrencegalve.vercel.app"><img src="./assets/portfolio-main.svg" alt="Visit my main portfolio — Projects, skills, and the work behind them." width="100%"></a>
+  <a href="https://portfolio.leolawrencegalve.workers.dev"><img src="./assets/portfolio-cloudflare-card.svg?v=3" alt="Visit my main portfolio — A fresh design and a different way to explore my work." width="100%"></a>
 </p>
 
 <p>
-  <a href="https://leolawrencegalve.vercel.app"><img src="./assets/portfolio-desktop.svg" alt="Open my Windows 11-inspired desktop portfolio." width="100%"></a>
+  <a href="https://lawrencegalve.vercel.app"><img src="./assets/portfolio-main.svg" alt="Explore another portfolio with projects, skills, and the thinking behind the build." width="100%"></a>
 </p>
 
 <p>
-  <a href="https://portfolio.leolawrencegalve.workers.dev"><img src="./assets/portfolio-cloudflare-card.svg?v=2" alt="Explore my new Cloudflare portfolio — A separate design and experience." width="100%"></a>
+  <a href="https://leolawrencegalve.vercel.app"><img src="./assets/portfolio-desktop.svg" alt="Explore my Windows 11-inspired desktop portfolio." width="100%"></a>
 </p>
 
 <br>
