@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-signal.svg" alt="Leo Lawrence Galve — Full-stack developer. Clean interfaces. Useful software." width="100%">
+<img src="./profile-banner-dark.svg" alt="Leo Lawrence Galve — Full-stack developer. Clean interfaces. Useful software." width="100%">
 
 ### Thoughtful design. Solid code.
 
