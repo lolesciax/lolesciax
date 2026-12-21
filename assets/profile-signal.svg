@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Leo Lawrence Galve — Full-stack developer</title>
+  <desc id="desc">A black and platinum profile banner with an animated signal traveling from an interface through an API to a database.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080808"/><stop offset="1" stop-color="#202020"/>
+    </linearGradient>
+    <linearGradient id="platinum" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FAFAFA"/><stop offset="1" stop-color="#AFAFAF"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#353535" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="418" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .signal { opacity:0; offset-path:path('M756 239H817L854 178H952L989 239H1087'); }
+    .stage-light { opacity:.32; }
+    .marker { opacity:.7; }
+    @media (prefers-reduced-motion:no-preference) {
+      .signal { animation:transmit 6s cubic-bezier(.45,0,.35,1) 3; }
+      .stage-light { animation:receive 6s ease-out 3; }
+      .stage-light:nth-child(2) { animation-delay:.85s; }
+      .stage-light:nth-child(3) { animation-delay:1.65s; }
+      .marker { animation:mark 1.5s cubic-bezier(.2,.8,.2,1) both; }
+    }
+    @keyframes transmit {
+      0% { offset-distance:0%; opacity:0; }
+      9%, 48% { opacity:1; }
+      61%, 100% { offset-distance:100%; opacity:0; }
+    }
+    @keyframes receive { 0%,100% { opacity:.32; } 14% { opacity:.95; } 40% { opacity:.32; } }
+    @keyframes mark { from { opacity:0; transform:translateX(-16px); } }
+    @media (max-width:600px) {
+      .diagram, .rule { display:none; }
+      .name { font-size:92px; }
+      .role { font-size:54px; }
+      .focus { font-size:39px; }
+      .handle { font-size:31px; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#surface)"/>
+    <path class="rule" d="M651 42V378" stroke="#393939"/>
+    <g fill="#EDEDED" font-family="Arial, Helvetica, sans-serif">
+      <text class="handle" x="52" y="83" fill="#BDBDBD" font-family="Consolas, monospace" font-size="19">@lolesciax</text>
+      <text class="name" x="48" y="162" fill="url(#platinum)" font-size="69" font-weight="700" letter-spacing="-2.5">
+        <tspan x="48">Leo Lawrence</tspan><tspan x="48" dy="88">Galve.</tspan>
+      </text>
+      <text class="role" x="52" y="319" font-size="32" font-weight="600">Full-stack developer</text>
+      <text class="focus" x="52" y="366" fill="#BBBBBB" font-size="23">Web and mobile development</text>
+    </g>
+    <path class="marker" d="M52 105H92" stroke="#D5D5D5" stroke-width="2"/>
+    <g class="diagram">
+      <rect x="685" y="43" width="467" height="334" rx="16" fill="#111111" stroke="#454545"/>
+      <rect x="702" y="94" width="433" height="266" rx="10" fill="url(#grid)" opacity=".62"/>
+      <path d="M685 92H1152" stroke="#424242"/>
+      <text x="714" y="75" fill="#C5C5C5" font-family="Consolas, monospace" font-size="18">Application flow</text>
+      <path d="M756 239H817L854 178H952L989 239H1087" fill="none" stroke="#888888" stroke-width="2"/>
+      <g fill="#131313" stroke="#9B9B9B" stroke-width="2">
+        <rect x="728" y="221" width="55" height="36" rx="5"/>
+        <rect x="883" y="155" width="43" height="46" rx="6"/>
+        <rect x="1066" y="220" width="42" height="38" rx="6"/>
+      </g>
+      <g fill="none" stroke="#B9B9B9" stroke-width="1.5">
+        <path d="M729 232H782M750 241L745 246L750 251M761 241L766 246L761 251"/>
+        <path d="M890 168H919M890 178H919M890 188H919"/>
+        <ellipse cx="1087" cy="229" rx="13" ry="4"/>
+        <path d="M1074 229V247C1074 252 1100 252 1100 247V229M1074 238C1074 243 1100 243 1100 238"/>
+      </g>
+      <g fill="#EEEEEE">
+        <circle class="stage-light" cx="756" cy="204" r="3"/>
+        <circle class="stage-light" cx="904" cy="139" r="3"/>
+        <circle class="stage-light" cx="1087" cy="204" r="3"/>
+      </g>
+      <g fill="#C5C5C5" text-anchor="middle" font-family="Consolas, monospace" font-size="15">
+        <text x="756" y="287">Interface</text><text x="904" y="236">API</text><text x="1087" y="287">Database</text>
+      </g>
+      <circle class="signal" r="4" fill="#FFFFFF"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="22" fill="none" stroke="#494949"/>
+</svg>

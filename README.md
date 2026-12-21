@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile-banner-dark.svg" alt="Leo Lawrence Galve — Full-stack developer. Clean interfaces. Useful software." width="100%">
+<img src="./assets/profile-signal.svg" alt="Leo Lawrence Galve — Full-stack developer. Clean interfaces. Useful software." width="100%">
 
 ### Thoughtful design. Solid code.
 
@@ -80,16 +80,16 @@ software that solves real needs and works reliably every day.
 **SMaRT-PDM** · Scholarship Management and Records Tracking<br>
 <sub>A team project for the Office for Scholarship and Financial Assistance at Pambayang Dalubhasaan ng Marilao.</sub>
 
-<p><img src="./assets/project-web.svg" alt="SMaRT-PDM Web — A scholarship management platform for applications, scholar records, document reviews, renewals, and reports." width="100%"></p>
+<p><img src="./assets/project-web.svg?v=2" alt="SMaRT-PDM Web — A scholarship management platform for applications, scholar records, document reviews, renewals, and reports." width="100%"></p>
 
-<p><img src="./assets/project-app.svg" alt="SMaRT-PDM App — An Android companion for student scholarship applications and renewals." width="100%"></p>
+<p><img src="./assets/project-app.svg?v=2" alt="SMaRT-PDM App — An Android companion for student scholarship applications and renewals." width="100%"></p>
 
 <br>
 
 <h2><a name="beyond-the-code"></a><img src="./assets/section-portfolios.svg" alt="Find your way in — Portfolios and links" width="100%"></h2>
 
 <p>
-  <a href="https://portfolio.leolawrencegalve.workers.dev"><img src="./assets/portfolio-cloudflare-card.svg?v=3" alt="Visit my main portfolio — A fresh design and a different way to explore my work." width="100%"></a>
+  <a href="https://portfolio.leolawrencegalve.workers.dev"><img src="./assets/portfolio-cloudflare-card.svg?v=4" alt="Visit my main portfolio — A fresh design and a different way to explore my work." width="100%"></a>
 </p>
 
 <p>
